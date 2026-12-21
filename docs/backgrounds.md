@@ -38,8 +38,8 @@ cyan    #8be9fd   (H 190)
 green   #50fa7b   yellow #f1fa8c   orange #ffb86c   red #ff5555
 ```
 
-Off-palette accents are the most common failure. Two from the current set, for
-calibration: a teal at H 184 (against Dracula's cyan at 190) and an electric
+Off-palette accents are the most common failure. Two from the theme's first set,
+for calibration: a teal at H 184 (against Dracula's cyan at 190) and an electric
 violet at H 287 (against purple at 265). Neither is wrong on a wallpaper, but
 they will not match window borders or panel chrome, so keep them incidental
 rather than the subject.
@@ -59,14 +59,33 @@ rather than the subject.
 ## Naming
 
 ```
-backgrounds/0-castle.webp
+backgrounds/0-moonrise.webp
 backgrounds/1-portal.webp
-backgrounds/2-sigil.webp
+backgrounds/2-phases.webp
+backgrounds/3-cape.webp
+backgrounds/4-castle.webp
 ```
 
 `omarchy-theme-set` sorts the directory and takes the first entry as the
 default when the current wallpaper is not one of the theme's own, so the number
 prefix decides what a new user sees first. Name the rest for what they show.
+
+## Drawing one in code
+
+`0` to `3` are drawn by `scripts/render-backgrounds.py`, which needs numpy and
+Pillow. Name a picture to render only that one, and use `--out` to try a change
+without overwriting the shipped files:
+
+```sh
+python3 scripts/render-backgrounds.py 0-moonrise --out /tmp/backgrounds
+```
+
+Each picture is one function listed in `PICTURES`; add another there. The script
+adds about one level of grain before encoding, to keep the dark gradients from
+banding.
+
+`4-castle.webp` is a generated painting from before this script. It is below the
+resolution above and stays because nothing here can redraw it.
 
 ## A prompt to start from
 
