@@ -26,7 +26,7 @@ strips the `omarchy-` prefix and the `-theme` suffix — so this installs as
 | --- | --- |
 | ![A castle on a crag in front of a pink moon](backgrounds/0-moonrise.webp) `0-moonrise` (default) | ![Nested rings opening onto light over still water](backgrounds/1-portal.webp) `1-portal` |
 | ![Moon phases set around a graduated dial](backgrounds/2-phases.webp) `2-phases` | ![Purple and pink folds of heavy cloth](backgrounds/3-cape.webp) `3-cape` |
-| ![A cloaked figure facing a castle](backgrounds/4-castle.webp) `4-castle` | |
+| ![A cloaked figure facing a castle](backgrounds/4-castle.webp) `4-castle` | ![The castle alone, above a dark river valley](backgrounds/5-keep.webp) `5-keep` |
 
 ## Palette
 
@@ -59,10 +59,11 @@ They are read through the gradient helpers in
 colour names out of this file — so `blue magenta 45deg` is Dracula's purple
 running into its pink, without a second copy of either hex.
 
-`backgrounds/` carries five wallpapers; the theme switcher cycles them and
+`backgrounds/` carries six wallpapers; the theme switcher cycles them and
 `0-moonrise.webp` is the default. The first four are 3840x2160 and drawn by
 `scripts/render-backgrounds.py`, which takes its accents from `colors.toml`.
-**`4-castle.webp` is 1672x941**: fine at 1080p, soft on a 1440p or 4K display.
+**`4-castle.webp` and `5-keep.webp` are 1672x941**: fine at 1080p, soft on a
+1440p or 4K display.
 Your own wallpapers go in `~/.config/omarchy/backgrounds/dracula/`, which is
 picked up without touching this repository. `docs/backgrounds.md` is the spec
 for adding more.
