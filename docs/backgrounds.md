@@ -64,6 +64,7 @@ backgrounds/1-portal.webp
 backgrounds/2-phases.webp
 backgrounds/3-cape.webp
 backgrounds/4-castle.webp
+backgrounds/5-keep.webp
 ```
 
 `omarchy-theme-set` sorts the directory and takes the first entry as the
@@ -84,8 +85,9 @@ Each picture is one function listed in `PICTURES`; add another there. The script
 adds about one level of grain before encoding, to keep the dark gradients from
 banding.
 
-`4-castle.webp` is a generated painting from before this script. It is below the
-resolution above and stays because nothing here can redraw it.
+`4-castle.webp` and `5-keep.webp` are generated paintings from before this
+script. They are below the resolution above and stay because nothing here can
+redraw them.
 
 ## A prompt to start from
 
