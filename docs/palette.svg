@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 432" role="img" aria-label="The theme palette, as named in colors.toml" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
+<rect x="0" y="0" width="160" height="144" fill="#191a21"/><text x="12" y="112" fill="#f8f8f2">darker_background</text><text x="12" y="130" fill="#f8f8f2" >#191a21</text>
+<rect x="160" y="0" width="160" height="144" fill="#21222c"/><text x="172" y="112" fill="#f8f8f2">dark_background</text><text x="172" y="130" fill="#f8f8f2" >#21222c</text>
+<rect x="320" y="0" width="160" height="144" fill="#282a36"/><text x="332" y="112" fill="#f8f8f2">background</text><text x="332" y="130" fill="#f8f8f2" >#282a36</text>
+<rect x="480" y="0" width="160" height="144" fill="#363848"/><text x="492" y="112" fill="#f8f8f2">lighter_background</text><text x="492" y="130" fill="#f8f8f2" >#363848</text>
+<rect x="640" y="0" width="160" height="144" fill="#44475a"/><text x="652" y="112" fill="#f8f8f2">selection</text><text x="652" y="130" fill="#f8f8f2" >#44475a</text>
+<rect x="800" y="0" width="160" height="144" fill="#6272a4"/><text x="812" y="112" fill="#f8f8f2">muted</text><text x="812" y="130" fill="#f8f8f2" >#6272a4</text>
+<rect x="960" y="0" width="160" height="144" fill="#f8f8f2"/><text x="972" y="112" fill="#191a21">foreground</text><text x="972" y="130" fill="#191a21" >#f8f8f2</text>
+<rect x="0" y="144" width="160" height="144" fill="#ff5555"/><text x="12" y="256" fill="#191a21">red</text><text x="12" y="274" fill="#191a21" >#ff5555</text>
+<rect x="160" y="144" width="160" height="144" fill="#ffb86c"/><text x="172" y="256" fill="#191a21">orange</text><text x="172" y="274" fill="#191a21" >#ffb86c</text>
+<rect x="320" y="144" width="160" height="144" fill="#f1fa8c"/><text x="332" y="256" fill="#191a21">yellow</text><text x="332" y="274" fill="#191a21" >#f1fa8c</text>
+<rect x="480" y="144" width="160" height="144" fill="#50fa7b"/><text x="492" y="256" fill="#191a21">green</text><text x="492" y="274" fill="#191a21" >#50fa7b</text>
+<rect x="640" y="144" width="160" height="144" fill="#8be9fd"/><text x="652" y="256" fill="#191a21">cyan</text><text x="652" y="274" fill="#191a21" >#8be9fd</text>
+<rect x="800" y="144" width="160" height="144" fill="#bd93f9"/><text x="812" y="256" fill="#191a21">blue</text><text x="812" y="274" fill="#191a21" >#bd93f9</text>
+<rect x="960" y="144" width="160" height="144" fill="#ff79c6"/><text x="972" y="256" fill="#191a21">magenta</text><text x="972" y="274" fill="#191a21" >#ff79c6</text>
+<rect x="0" y="288" width="160" height="144" fill="#ff6e6e"/><text x="12" y="400" fill="#191a21">bright_red</text><text x="12" y="418" fill="#191a21" >#ff6e6e</text>
+<rect x="160" y="288" width="160" height="144" fill="#ffffa5"/><text x="172" y="400" fill="#191a21">bright_yellow</text><text x="172" y="418" fill="#191a21" >#ffffa5</text>
+<rect x="320" y="288" width="160" height="144" fill="#69ff94"/><text x="332" y="400" fill="#191a21">bright_green</text><text x="332" y="418" fill="#191a21" >#69ff94</text>
+<rect x="480" y="288" width="160" height="144" fill="#a4ffff"/><text x="492" y="400" fill="#191a21">bright_cyan</text><text x="492" y="418" fill="#191a21" >#a4ffff</text>
+<rect x="640" y="288" width="160" height="144" fill="#d6acff"/><text x="652" y="400" fill="#191a21">bright_blue</text><text x="652" y="418" fill="#191a21" >#d6acff</text>
+<rect x="800" y="288" width="160" height="144" fill="#ff92df"/><text x="812" y="400" fill="#191a21">bright_magenta</text><text x="812" y="418" fill="#191a21" >#ff92df</text>
+<rect x="960" y="288" width="160" height="144" fill="#ffffff"/><text x="972" y="400" fill="#191a21">bright_foreground</text><text x="972" y="418" fill="#191a21" >#ffffff</text>
+</svg>
